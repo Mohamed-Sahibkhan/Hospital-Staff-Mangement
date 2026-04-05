@@ -1,0 +1,6 @@
+2026-04-05 14:20:54 - Login attempt: username=admin | payload_password=present
+2026-04-05 14:20:54 - User found id=1 full_name=System Administrator verified=yes
+2026-04-05 14:34:06 - Login attempt: username=admin | payload_password=present
+2026-04-05 14:34:06 - User found id=1 full_name=System Administrator verified=yes
+2026-04-05 15:06:01 - Login attempt: username=admin | payload_password=present
+2026-04-05 15:06:02 - User found id=1 full_name=System Administrator verified=yes
